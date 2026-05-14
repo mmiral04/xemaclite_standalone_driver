@@ -1,0 +1,3 @@
+*.o
+ping_req_example
+.vscode/
